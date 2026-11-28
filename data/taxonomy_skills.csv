@@ -1,0 +1,55 @@
+skill_name,category
+Python,Backend
+FastAPI,Backend
+Django,Backend
+Flask,Backend
+Node.js,Backend
+Express.js,Backend
+PHP,Backend
+CodeIgniter,Backend
+Laravel,Backend
+Go,Backend
+REST APIs,Backend
+GraphQL,Backend
+WebSockets,Backend
+Pydantic,Backend
+SQLAlchemy,Backend
+React,Frontend
+Next.js,Frontend
+TypeScript,Frontend
+JavaScript,Frontend
+HTML5,Frontend
+CSS3,Frontend
+Tailwind CSS,Frontend
+Vue.js,Frontend
+OpenAI API,AI/LLM
+Claude API,AI/LLM
+Hugging Face,AI/LLM
+Prompt Engineering,AI/LLM
+RAG,AI/LLM
+LangChain,AI/LLM
+LlamaIndex,AI/LLM
+Embeddings,AI/LLM
+FAISS,Vector DB
+pgvector,Vector DB
+Pinecone,Vector DB
+Weaviate,Vector DB
+Supabase,Database
+PostgreSQL,Database
+MySQL,Database
+MongoDB,Database
+Redis,Database
+SQLite,Database
+DynamoDB,Database
+Pandas,Data
+NumPy,Data
+Scikit-Learn,Data
+Docker,DevOps
+Git,DevOps
+GitHub Actions,DevOps
+AWS,Cloud
+AWS Lambda,Cloud
+Amazon S3,Cloud
+Linux,DevOps
+Pytest,Testing
+Jest,Testing
